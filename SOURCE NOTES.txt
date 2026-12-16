@@ -1,0 +1,4 @@
+Palpagos overlay: https://paldb.cc/DataTable/UI/DT_PaldexDistributionData.json
+Palpagos labels: https://paldb.cc/js/map_data_en.js
+Habitat and partner reference: https://github.com/beliarance/palworld-kb/tree/cf9ecbe832e3a2a9e2d78d6579a082d968b68f17
+Map coordinates are rounded Palpagos map X/Y, not guaranteed individual spawns. The installed game build has not been matched to the reference index.
